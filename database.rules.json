@@ -1,0 +1,47 @@
+{
+  "rules": {
+    "publicProfiles": {
+      "$uid": {
+        ".read": "auth != null",
+        ".write": "auth != null && auth.uid === $uid"
+      }
+    },
+    "friendRequests": {
+      "$recipientUid": {
+        "$senderUid": {
+          ".read": "auth != null && auth.uid === $recipientUid",
+          ".write": "auth != null && (auth.uid === $senderUid || (auth.uid === $recipientUid && !newData.exists()))",
+          ".validate": "newData.hasChildren(['senderUid', 'senderName', 'createdAt']) && newData.child('senderUid').val() === $senderUid"
+        }
+      }
+    },
+    "friendLinks": {
+      "$uid": {
+        "$friendUid": {
+          ".read": "auth != null && auth.uid === $uid",
+          ".write": "auth != null && (auth.uid === $uid || (auth.uid === $friendUid && root.child('friendRequests').child($friendUid).child($uid).exists()))"
+        }
+      }
+    },
+    "conversations": {
+      "$uidA": {
+        "$uidB": {
+          "messages": {
+            ".read": "auth != null && (auth.uid === $uidA || auth.uid === $uidB) && root.child('friendLinks').child($uidA).child($uidB).val() === true && root.child('friendLinks').child($uidB).child($uidA).val() === true",
+            "$messageId": {
+              ".write": "auth != null && !data.exists() && newData.exists() && auth.uid === newData.child('senderUid').val() && (auth.uid === $uidA || auth.uid === $uidB) && root.child('friendLinks').child($uidA).child($uidB).val() === true && root.child('friendLinks').child($uidB).child($uidA).val() === true",
+              ".validate": "newData.hasChildren(['senderUid', 'senderName', 'text', 'createdAt']) && (newData.child('senderUid').val() === $uidA || newData.child('senderUid').val() === $uidB) && newData.child('text').isString() && newData.child('text').val().length <= 2000"
+            }
+          }
+        }
+      }
+    },
+    "rooms": {
+      ".read": "auth != null",
+      "$roomId": {
+        ".write": "auth != null && ((!data.exists() && newData.child('ownerUid').val() === auth.uid) || (data.exists() && data.child('ownerUid').val() === auth.uid && (!newData.exists() || newData.child('ownerUid').val() === auth.uid)))",
+        ".validate": "newData.hasChildren(['name', 'description', 'emoji', 'ownerUid', 'createdAt']) && newData.child('name').isString() && newData.child('name').val().length > 0 && newData.child('name').val().length <= 30 && newData.child('description').isString() && newData.child('description').val().length <= 80 && newData.child('ownerUid').val() === auth.uid"
+      }
+    }
+  }
+}
