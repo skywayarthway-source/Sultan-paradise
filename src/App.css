@@ -1260,3 +1260,56 @@ body {
   font-weight: 800 !important;
   text-align: center;
 }
+
+/* SAIMA AKHTAR hero readability fix */
+.hero-card h1 {
+  color: #56345f !important;
+  text-shadow: none !important;
+}
+.hero-card h1 em {
+  color: #ffffff !important;
+}
+.hero-card p {
+  color: #604568 !important;
+  font-weight: 500 !important;
+}
+.hero-card .eyebrow,
+.hero-card > small {
+  color: #795b80 !important;
+}
+.hero-card .primary-btn {
+  background: #ffffff !important;
+  color: #814b78 !important;
+  border: 1px solid #ffffff !important;
+  box-shadow: 0 5px 18px #86558a22 !important;
+}
+
+/* SAIMA AKHTAR - Final home hero contrast */
+.app-shell .hero-card h1 {
+  color: #4b2d52 !important;
+  -webkit-text-fill-color: #4b2d52 !important;
+  opacity: 1 !important;
+  text-shadow: none !important;
+}
+
+.app-shell .hero-card h1 em {
+  color: #ffffff !important;
+  -webkit-text-fill-color: #ffffff !important;
+}
+
+.app-shell .hero-card p {
+  color: #59405f !important;
+  opacity: 1 !important;
+}
+
+.app-shell .hero-card .eyebrow {
+  color: #80658a !important;
+  opacity: 1 !important;
+}
+
+.app-shell .hero-card .primary-btn {
+  background: #ffffff !important;
+  color: #80517d !important;
+  border: 0 !important;
+  box-shadow: 0 6px 20px #80517d30 !important;
+}

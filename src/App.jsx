@@ -162,10 +162,10 @@ function ModernMic() {
 
 const translations = {
   "en": {
-    "Loading SULTAN PARADISE...": "Loading SULTAN PARADISE...",
+    "Loading SAIMA AKHTAR...": "Loading SAIMA AKHTAR...",
     "Create your account": "Create your account",
     "Welcome back": "Welcome back",
-    "Join SULTAN PARADISE and make beautiful memories.": "Join SULTAN PARADISE and make beautiful memories.",
+    "Join SAIMA AKHTAR and make beautiful memories.": "Join SAIMA AKHTAR and make beautiful memories.",
     "Log in to continue to your little world.": "Log in to continue to your little world.",
     "Email address": "Email address",
     "Enter your email": "Enter your email",
@@ -277,10 +277,10 @@ const translations = {
     "A heart from Pakistan to Bangladesh": "A heart from Pakistan to Bangladesh"
   },
   "ur": {
-    "Loading SULTAN PARADISE...": "SULTAN PARADISE لوڈ ہو رہی ہے...",
+    "Loading SAIMA AKHTAR...": "SAIMA AKHTAR لوڈ ہو رہی ہے...",
     "Create your account": "اپنا اکاؤنٹ بنائیں",
     "Welcome back": "واپس خوش آمدید",
-    "Join SULTAN PARADISE and make beautiful memories.": "SULTAN PARADISE میں شامل ہوں اور خوبصورت یادیں بنائیں۔",
+    "Join SAIMA AKHTAR and make beautiful memories.": "SAIMA AKHTAR میں شامل ہوں اور خوبصورت یادیں بنائیں۔",
     "Log in to continue to your little world.": "اپنی دنیا میں جانے کے لیے لاگ اِن کریں۔",
     "Email address": "ای میل ایڈریس",
     "Enter your email": "اپنی ای میل لکھیں",
@@ -392,10 +392,10 @@ const translations = {
     "A heart from Pakistan to Bangladesh": "پاکستان سے بنگلہ دیش تک محبت"
   },
   "bn": {
-    "Loading SULTAN PARADISE...": "SULTAN PARADISE লোড হচ্ছে...",
+    "Loading SAIMA AKHTAR...": "SAIMA AKHTAR লোড হচ্ছে...",
     "Create your account": "তোমার অ্যাকাউন্ট তৈরি করো",
     "Welcome back": "আবার স্বাগতম",
-    "Join SULTAN PARADISE and make beautiful memories.": "SULTAN PARADISE-এ যোগ দাও এবং সুন্দর স্মৃতি তৈরি করো।",
+    "Join SAIMA AKHTAR and make beautiful memories.": "SAIMA AKHTAR-এ যোগ দাও এবং সুন্দর স্মৃতি তৈরি করো।",
     "Log in to continue to your little world.": "তোমার ছোট্ট পৃথিবীতে যেতে লগ ইন করো।",
     "Email address": "ইমেইল ঠিকানা",
     "Enter your email": "তোমার ইমেইল লিখো",
@@ -508,6 +508,90 @@ const translations = {
   }
 }
 
+
+translations["my"] = {
+  "Home": "ပင်မစာမျက်နှာ",
+  "Friends": "သူငယ်ချင်းများ",
+  "Chat": "စကားပြောရန်",
+  "Rooms": "အခန်းများ",
+  "Profile": "ပရိုဖိုင်",
+  "Messages": "မက်ဆေ့ချ်များ",
+  "Gift Shop": "လက်ဆောင်ဆိုင်",
+  "Voice Rooms": "အသံခန်းများ",
+  "Notifications": "အသိပေးချက်များ",
+  "Settings": "ဆက်တင်များ",
+  "Search": "ရှာဖွေရန်",
+  "Send": "ပို့ရန်",
+  "Cancel": "ပယ်ဖျက်ရန်",
+  "Save": "သိမ်းရန်",
+  "Edit Profile": "ပရိုဖိုင်ပြင်ရန်",
+  "Country": "နိုင်ငံ",
+  "Online": "အွန်လိုင်း",
+  "Offline": "အော့ဖ်လိုင်း",
+  "Away": "မရှိသေးပါ",
+  "Add Friend": "သူငယ်ချင်းထည့်ရန်",
+  "Accept": "လက်ခံရန်",
+  "Decline": "ငြင်းပယ်ရန်",
+  "Coins": "ဒင်္ဂါးများ",
+  "Send Gift": "လက်ဆောင်ပို့ရန်",
+  "Join Room": "အခန်းဝင်ရန်",
+  "Leave Room": "အခန်းမှထွက်ရန်",
+  "Welcome Back": "ပြန်လည်ကြိုဆိုပါတယ်",
+  "Your Little World": "သင့်ရဲ့ကမ္ဘာလေး",
+  "Choose language": "ဘာသာစကားရွေးပါ",
+  "Loading...": "ဖွင့်နေသည်...",
+  "Back": "နောက်သို့",
+  "Close": "ပိတ်ရန်",
+  "Done": "ပြီးပါပြီ",
+  "Create Room": "အခန်းဖန်တီးရန်",
+  "No friends yet": "သူငယ်ချင်းမရှိသေးပါ",
+  "Start chatting": "စကားစပြောပါ",
+  "Type a message": "စာရိုက်ပါ",
+  "Gift": "လက်ဆောင်",
+  "Rose": "နှင်းဆီ",
+  "Heart": "နှလုံးသား",
+  "Teddy": "ဝက်ဝံရုပ်",
+  "Crown": "သရဖူ",
+  "Diamond": "စိန်",
+  "Castle": "ရဲတိုက်",
+  "Bio": "ကိုယ်ရေးအကျဉ်း",
+  "About Me": "ကျွန်ုပ်အကြောင်း",
+  "Gender": "လိင်",
+  "Male": "အမျိုးသား",
+  "Female": "အမျိုးသမီး",
+  "Age": "အသက်",
+  "Username": "အသုံးပြုသူအမည်",
+  "Logout": "ထွက်ရန်",
+  "Sign Up": "အကောင့်ဖွင့်ရန်",
+  "Sign In": "ဝင်ရန်",
+  "Continue": "ဆက်လုပ်ရန်",
+  "Bestie": "အချစ်ဆုံးသူငယ်ချင်း",
+  "Sister": "အစ်မ",
+  "Brother": "အစ်ကို",
+  "View Profile": "ပရိုဖိုင်ကြည့်ရန်",
+  "No messages yet": "မက်ဆေ့ချ်မရှိသေးပါ",
+  "Room ID": "အခန်း ID",
+  "Mic On": "မိုက်ဖွင့်ထားသည်",
+  "Mic Off": "မိုက်ပိတ်ထားသည်",
+  "Welcome to SAIMA AKHTAR": "SAIMA AKHTAR မှ ကြိုဆိုပါတယ်"
+};
+
+const COUNTRIES = [
+  { name: 'Indonesia', flag: '🇮🇩' },
+  { name: 'Bangladesh', flag: '🇧🇩' },
+  { name: 'India', flag: '🇮🇳' },
+  { name: 'Pakistan', flag: '🇵🇰' },
+  { name: 'Philippines', flag: '🇵🇭' },
+  { name: 'Qatar', flag: '🇶🇦' },
+  { name: 'Saudi Arabia', flag: '🇸🇦' },
+  { name: 'Singapore', flag: '🇸🇬' },
+  { name: 'Thailand', flag: '🇹🇭' },
+  { name: 'Myanmar', flag: '🇲🇲' },
+  { name: 'UAE', flag: '🇦🇪' },
+  { name: 'United States', flag: '🇺🇸' },
+  { name: 'World', flag: '🌍' },
+];
+
 function App() {
   const [language, setLanguage] = useState(() => localStorage.getItem('rima-islam-language') || 'en')
   const t = value => translations[language]?.[value] || value
@@ -542,7 +626,7 @@ function App() {
           auth, authEmail.trim(), authPassword
         )
         setAuthUser(result.user)
-        setAuthNotice('Account created successfully! Welcome to SULTAN PARADISE.')
+        setAuthNotice('Account created successfully! Welcome to SAIMA AKHTAR.')
       } else {
         const result = await signInWithEmailAndPassword(
           auth, authEmail.trim(), authPassword
@@ -896,7 +980,7 @@ function App() {
         const person = users.find(item => item.id === uid)
         return person || {
           id: uid,
-          name: 'SULTAN PARADISE Member',
+          name: 'SAIMA AKHTAR Member',
           status: 'Offline',
           color: 'avatar-2'
         }
@@ -912,7 +996,7 @@ function App() {
       const data = snapshot.val() || {}
       setRequests(Object.entries(data).map(([uid, item]) => ({
         id: uid,
-        name: item?.senderName || users.find(person => person.id === uid)?.name || 'SULTAN PARADISE Member'
+        name: item?.senderName || users.find(person => person.id === uid)?.name || 'SAIMA AKHTAR Member'
       })))
     }, error => console.error('Could not load requests:', error))
   }, [authUser?.uid, users])
@@ -993,7 +1077,7 @@ function App() {
     try {
       await set(ref(db, `friendRequests/${person.id}/${authUser.uid}`), {
         senderUid: authUser.uid,
-        senderName: profile.displayName || authUser.email || 'SULTAN PARADISE Member',
+        senderName: profile.displayName || authUser.email || 'SAIMA AKHTAR Member',
         createdAt: Date.now()
       })
       setNotice(`Friend request sent to ${person.name}!`)
@@ -1091,7 +1175,7 @@ function App() {
   const nav = ['Home', 'Friends', 'Chat', 'Rooms', 'Profile']
 
   if (authLoading) {
-    return <main className="app-shell auth-shell"><div className="auth-card">{t("Loading SULTAN PARADISE...")}</div></main>
+    return <main className="app-shell auth-shell"><div className="auth-card">{t("Loading SAIMA AKHTAR...")}</div></main>
   }
 
   if (!authUser) {
@@ -1102,11 +1186,12 @@ function App() {
             <option value="en">🇬🇧 English</option>
             <option value="ur">🇵🇰 اردو</option>
             <option value="bn">🇧🇩 বাংলা</option>
+            <option value="my">🇲🇲 မြန်မာ</option>
           </select>
           <div className="auth-logo">♡</div>
-          <small className="auth-eyebrow">YOUR ROYAL PARADISE</small>
+          <small className="auth-eyebrow">YOUR LITTLE WORLD</small>
           <h1>{authMode === 'signup' ? 'Create your account' : 'Welcome back'}</h1>
-          <p>{authMode === 'signup' ? 'Join SULTAN PARADISE and make beautiful memories.' : 'Log in to continue to your little world.'}</p>
+          <p>{authMode === 'signup' ? 'Join SAIMA AKHTAR and make beautiful memories.' : 'Log in to continue to your little world.'}</p>
           <form onSubmit={handleAuth}>
             <label>{t("Email address")}</label>
             <input type="email" value={authEmail} onChange={e => setAuthEmail(e.target.value)} placeholder="Enter your email" autoComplete="email" required />
@@ -1153,13 +1238,14 @@ function App() {
       <header className="topbar">
         <div className="brand">
           <span className="brand-icon">♡</span>
-          <div><strong>SULTAN PARADISE</strong><small>YOUR ROYAL PARADISE</small></div>
+          <div><strong>SAIMA AKHTAR</strong><small>YOUR LITTLE WORLD</small></div>
         </div>
         <div className="topbar-actions">
           <select className="language-select" aria-label="Choose language" value={language} onChange={e => changeLanguage(e.target.value)}>
             <option value="en">🇬🇧 English</option>
             <option value="ur">🇵🇰 اردو</option>
             <option value="bn">🇧🇩 বাংলা</option>
+            <option value="my">🇲🇲 မြန်မာ</option>
           </select>
           <button className="notification-bell" onClick={openNotifications} aria-label="Notifications">
             🔔
@@ -1259,7 +1345,7 @@ function App() {
               <div className="list-info"><strong>{selectedFriend.name}</strong><small>{selectedFriend.status}</small></div>
               <span className="chat-heart">♡</span>
             </div>
-            <div className="chat-date">TODAY · YYOUR ROYAL PARADISE</div>
+            <div className="chat-date">TODAY · YOUR LITTLE WORLD</div>
             <div className="chat-window">
               {(chats[selectedFriend.id] || []).map((item, index) =>
                 <div className={`bubble-wrap ${item.senderUid === authUser?.uid ? 'mine' : 'theirs'}`} key={index}>
@@ -1491,7 +1577,19 @@ function App() {
             <label>{t("Age")}</label>
             <input className="search-input" type="number" min="13" max="100" value={profile.age} onChange={e => setProfile(old => ({ ...old, age: e.target.value }))} placeholder={t("Enter your age")} />
             <label>{t("Country")}</label>
-            <input className="search-input" value={profile.country} onChange={e => setProfile(old => ({ ...old, country: e.target.value }))} placeholder={t("Enter your country")} maxLength={40} />
+            <select
+  className="search-input"
+  value={profile.country}
+  onChange={e => setProfile(old => ({ ...old, country: e.target.value }))}
+>
+  <option value="">Select your country</option>
+  {profile.country && !COUNTRIES.some(c => c.name === profile.country) && (
+    <option value={profile.country}>{profile.country}</option>
+  )}
+  {COUNTRIES.map(c => (
+    <option key={c.name} value={c.name}>{c.flag} {c.name}</option>
+  ))}
+</select>
             <label>{t("City")}</label>
             <input className="search-input" value={profile.city} onChange={e => setProfile(old => ({ ...old, city: e.target.value }))} placeholder={t("Enter your city")} maxLength={40} />
           </div>
